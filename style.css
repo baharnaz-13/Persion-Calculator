@@ -1,0 +1,63 @@
+/* استایل کلی صفحه */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f7d794, #778beb);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* جعبه اصلی ماشین حساب */
+.calculator {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 280px;
+}
+
+/* عنوان */
+.calculator h2 {
+  margin-bottom: 15px;
+  color: #2d3436;
+}
+
+/* استایل ورودی‌ها و انتخابگر */
+.calculator input,
+.calculator select {
+  width: 80px;
+  padding: 8px;
+  margin: 5px;
+  border: 2px solid #dcdde1;
+  border-radius: 8px;
+  font-size: 16px;
+  text-align: center;
+}
+
+/* دکمه */
+.calculator button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #00a8ff;
+  color: white;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.calculator button:hover {
+  background: #0097e6;
+}
+
+/* نتیجه */
+#result {
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #2f3640;
+}

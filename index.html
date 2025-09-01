@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>ماشین حساب ساده</title>
+  <!-- وصل کردن فایل CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator">
+    <h2>ماشین حساب</h2>
+
+    <!-- ورودی‌ها -->
+    <input id="num1" type="number" placeholder="عدد اول">
+    <input id="num2" type="number" placeholder="عدد دوم">
+
+    <!-- عملگر -->
+    <select id="operator">
+      <option value="+">+</option>
+      <option value="-">-</option>
+      <option value="*">*</option>
+      <option value="/">/</option>
+    </select>
+
+    <!-- دکمه -->
+    <button onclick="calculate()">=</button>
+
+    <!-- نمایش نتیجه -->
+    <p id="result">نتیجه: </p>
+  </div>
+
+  <!-- وصل کردن فایل JS -->
+  <script src="script.js"></script>
+</body>
+</html>
